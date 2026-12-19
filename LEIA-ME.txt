@@ -1,0 +1,11 @@
+POLÍCIA 2027 — PERFORMANCE 01
+
+Edição alternativa baseada na V27 enviada em 19/12/2026. Não substitui a V27. Prescrições e schema de backup preservados.
+
+TESTE LOCAL: extraia todos os arquivos em uma pasta, abra index.html no navegador. No menu Backup, importe uma cópia privada de policia-backup-2026-12-19.json. Não envie o JSON ao GitHub. O armazenamento local é separado do aplicativo original. Login e instalação PWA exigem hospedagem HTTPS; alguns navegadores limitam armazenamento em file://.
+
+PUBLICAÇÃO: crie um novo repositório GitHub Pages (por exemplo policia2027performance); envie os arquivos do site, sem backups pessoais. Não substitua os arquivos do repositório policia2027andre.
+
+FIREBASE (opcional): crie um projeto Firebase separado, habilite Google Authentication e autorize o domínio de hospedagem. Crie Firestore Standard em produção. Publique as regras firestore.rules deste pacote no console do novo projeto. Em Backup > Configuração inicial do Firebase, informe a configuração pública Web do NOVO projeto (não use o de André V27). Depois de sincronizar, importe o JSON uma única vez no perfil autenticado. A configuração local precisa ser feita em cada dispositivo ou incorporada ao index mediante revisão. Não há conexão real validada com este novo projeto.
+
+Abertura móvel preservada da V27; desktop entra diretamente no painel. Dados pessoais não incluídos. As barras de evolução conservam os marcos da V27; as metas individuais ficam separadas.
